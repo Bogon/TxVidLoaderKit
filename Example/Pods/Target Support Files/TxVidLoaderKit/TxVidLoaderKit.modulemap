@@ -1,0 +1,6 @@
+framework module TxVidLoaderKit {
+  umbrella header "TxVidLoaderKit-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,13 @@
+use_frameworks!
+
+platform :ios, '14.0'
+
+target 'TxVidLoaderKit_Example' do
+  pod 'TxVidLoaderKit', :path => '../'
+
+  target 'TxVidLoaderKit_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end

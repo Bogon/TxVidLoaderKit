@@ -1,0 +1,16 @@
+PODS:
+  - TxVidLoaderKit (1.2.1)
+
+DEPENDENCIES:
+  - TxVidLoaderKit (from `../`)
+
+EXTERNAL SOURCES:
+  TxVidLoaderKit:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  TxVidLoaderKit: 04b6e3572ee7737b439dfe93d56a11174ad90f27
+
+PODFILE CHECKSUM: 997c0ce53c79ab43a5adfe39d2d048133647d9da
+
+COCOAPODS: 1.16.2
